@@ -1,15 +1,15 @@
-volume_eau = float(input("entrer le volume d'eau : "))
-if volume_eau < 0 :
-    print("valeur invlalide")
-elif volume_eau <= 6 :
-    A_payer = volume_eau * 2
-    print(f"vous devez payer {A_payer}")
-elif volume_eau <= 20 :
-    volume_eau= volume_eau - 6
-    A_payer = 12 + volume_eau * 5
-    print(f"vous devez payer {A_payer}")
-else :
-    volume_eau= volume_eau - 20
-    A_payer = 82 + volume_eau * 8
-    print(f"vous devez payer {A_payer}")
-
+A = float(input("entrer valeur de A: "))
+B = float(input("entrer valeur de B: "))
+C = float(input("entrer valeur de C: "))
+if A == 0 or B == 0 or C == 0 :
+    print("le produit est nul")
+else:
+    if A < 0 and B > 0 and C > 0:
+       print("le produit est negatif")
+    elif B < 0 and A > 0 and C > 0:
+       print("le produit est negatif")
+    elif A > 0 and B > 0 and C < 0 :
+       print("le produit est negatif")
+    else :
+       print("le produit est positif")
+ 
