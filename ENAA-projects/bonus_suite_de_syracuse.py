@@ -1,14 +1,11 @@
-i=0
-etapes= 0
-n = int(input("entrer un nombre: "))
-while i != 1 :
+n = int(input("Entrer un nombre: "))
+etapes = 0
+
+while n != 1:
     if n % 2 == 0:
-        i=n/2
-        n=i
-        etapes +=1
-    elif n % 2 != 0:
-        i=n*3 + 1
-        n=i
-        etapes +=1
+        n = n // 2
     else:
-        print(f"{etapes} etapes")
+        n = n * 3 + 1
+    etapes += 1
+
+print(f"Depart = {n} ,{etapes} étapes, Maximum {etapes * 2}")
