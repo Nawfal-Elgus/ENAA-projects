@@ -7,7 +7,6 @@ assert double(4) == 8
 assert double(-1) == -2
 print("tout va bien")
 # quand on Change "double(-1) == 61" et on lance le programme ça retourne "AssertionError"
-note = float(input("entrer votre note: "))
 def mention_note(note):
     if note < 0 or note > 20 :
       print("Note invalide")
@@ -21,4 +20,4 @@ def mention_note(note):
       print("Bien")
     else :
       print("très Bien")
-mention_note(note) #on fait appelle à la fonction...
+mention_note(20) #on fait appelle à la fonction...
